@@ -4,20 +4,21 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#050914">
+<meta name="theme-color" content="#05050b">
 
-<title>100% Free Website Scanner | DANI SCAN - Ping, Port, DNS, IP, SSL, WHOIS & Security Check</title>
+<title>DANI SCAN | Network Diagnostics Platform</title>
 
-<meta name="description" content="Free online website and network diagnostics scanner. Check Ping, Ports, DNS, IP, SSL, WHOIS, Security Headers and Subdomain information. No login or payment required.">
-<meta name="keywords" content="free website scanner, free network scanner, ping checker, port checker, DNS lookup, website diagnostics">
+<meta name="description" content="DANI SCAN provides network diagnostics including Ping, DNS, SSL/TLS and security header checks.">
+<meta name="keywords" content="Dani Scan, Network Scanner, Ping Check, DNS Lookup, SSL Check, Security Headers">
 <meta name="author" content="Danyal Khan">
+
 <meta name="google-adsense-account" content="ca-pub-7225530172764220">
 <meta name="google-site-verification" content="xjRHD4jSl2NXG-EYxLTCeT0-SxBlofXG2DQpKIKU5s0">
 
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Dani Scan">
-<meta property="og:title" content="DANI SCAN - Free Website Scanner">
-<meta property="og:description" content="Free IP, SSL, Ping, Port and DNS diagnostics. No login required.">
+<meta property="og:site_name" content="DANI SCAN">
+<meta property="og:title" content="DANI SCAN - Network Diagnostics">
+<meta property="og:description" content="Network diagnostics and website security checks.">
 <meta property="og:url" content="https://daniscan.vercel.app/">
 
 <link rel="canonical" href="https://daniscan.vercel.app/">
@@ -28,7 +29,7 @@
 {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  "name": "Dani Scan",
+  "name": "DANI SCAN",
   "alternateName": ["Daniscan", "DANI SCAN"],
   "url": "https://daniscan.vercel.app/"
 }
@@ -37,15 +38,15 @@
 
 <body>
 
+<!-- LOADER -->
 <div id="loader">
-  <div class="loader-orbit">
-    <img class="loader-hacker-pic" src="/joker.jpg" alt="DANI SCAN">
-  </div>
+  <img class="loader-hacker-pic" src="/joker.jpg" alt="DANI SCAN">
   <div class="loader-logo">DANI <span>SCAN</span></div>
-  <div class="loader-sub">SECURE CONNECTION... <b>LOADING SYSTEM</b></div>
+  <div class="loader-sub">LOADING SYSTEM...</div>
+
   <div class="loader-box">
     <div class="loader-label">
-      <span>INITIALIZING SYSTEM</span>
+      <span>INITIALIZING</span>
       <span id="loader-percent">0%</span>
     </div>
     <div class="loader-line">
@@ -54,75 +55,195 @@
   </div>
 </div>
 
+<!-- NAVBAR -->
 <header class="navbar">
-  <a class="brand" href="#" onclick="goHome();return false;">
-    DANI <span>SCAN</span>
-  </a>
+  <div class="brand">DANI <span>SCAN</span></div>
 
   <div class="nav-right">
-    <span class="nav-status"><i></i> SYSTEM ONLINE</span>
-    <a class="wa-btn" href="https://wa.me/923435315207?text=Hi%20Dani%20SCAN!%20I%20want%20Paid%20Service." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">💬</a>
-    <div class="menu-icon" onclick="openMenu()" aria-label="Open menu">
-      <div></div><div></div><div></div>
+    <div class="nav-status">● ONLINE</div>
+
+    <a class="wa-btn"
+       href="https://wa.me/923435315207"
+       target="_blank"
+       rel="noopener"
+       aria-label="WhatsApp">💬</a>
+
+    <div class="menu-icon" onclick="openMenu()">
+      <div></div>
+      <div></div>
+      <div></div>
     </div>
   </div>
 </header>
 
+<!-- MENU -->
 <nav id="myMenu">
   <div class="menu-close" onclick="closeMenu()">✕</div>
+
   <div class="menu-brand">DANI <span>SCAN</span></div>
-  <div class="menu-caption">NETWORK INTELLIGENCE</div>
-  <a href="#" onclick="goHome();return false">⌂ &nbsp; Home</a>
-  <a href="#" onclick="goToScanner();return false">⌁ &nbsp; Network Scanner</a>
-  <a href="#" onclick="showCreator();return false">◉ &nbsp; About Creator</a>
-  <a href="#" onclick="showAbout();return false">ⓘ &nbsp; About Us</a>
-  <a href="#" onclick="showRating();return false">★ &nbsp; Rate Us</a>
+  <p class="menu-caption">NETWORK INTELLIGENCE</p>
+
+  <a href="#" onclick="goHome();return false">Home</a>
+  <a href="#" onclick="goToScanner();return false">Network Scanner</a>
+  <a href="#" onclick="showCreator();return false">About Creator</a>
+  <a href="#" onclick="showAbout();return false">About Us</a>
+  <a href="#" onclick="showRating();return false">⭐ Rate Us</a>
 </nav>
 
+<!-- NOTICE -->
 <div class="notice">
-  <marquee scrollamount="5">✦ Our mission: 50 FREE cybersecurity and network diagnostic tools in one place. No login. No registration. No payment.</marquee>
+  <marquee scrollamount="5">
+    DANI SCAN — Network Diagnostics Platform | Use only on domains you own or have permission to test.
+  </marquee>
 </div>
+
+<!-- ================================== -->
+<!-- HOME PAGE - DEFAULT VISIBLE PAGE   -->
+<!-- ================================== -->
 
 <div id="welcomeScreen">
+
+  <!-- HOME HERO -->
+  <section class="hero">
+
+    <div class="tag">NETWORK INTELLIGENCE PLATFORM</div>
+
+    <h1>
+      KNOW YOUR<br>
+      <span class="gradient">NETWORK.</span>
+    </h1>
+
+    <p>
+      Analyze website connectivity, inspect DNS records
+      and review important security configurations
+      with DANI SCAN.
+    </p>
+
+    <div style="margin-top:25px;">
+      <button class="primary-btn"
+              onclick="document.getElementById('authorizationBox').scrollIntoView({behavior:'smooth'});">
+        GET STARTED →
+      </button>
+    </div>
+
+    <div class="hero-note">
+      NETWORK DIAGNOSTICS • WEBSITE CHECKS • SECURITY AWARENESS
+    </div>
+
+  </section>
+
+  <!-- AUTHORIZATION CARD -->
   <main>
-    <section class="warning">
-      <div class="warning-symbol">⚠</div>
+
+    <section class="warning" id="authorizationBox">
+
+      <div class="warning-symbol">🛡</div>
+
       <div class="warning-content">
-        <div class="warning-title">AUTHORIZED USE ONLY</div>
-        <p>Only test domains you own or have explicit permission to assess.</p>
+
+        <div class="warning-title">
+          AUTHORIZED USE ONLY
+        </div>
+
+        <p>
+          DANI SCAN is intended for authorized network
+          diagnostics. Only test domains and systems
+          that you own or have explicit permission to assess.
+        </p>
+
         <label>
           <input type="checkbox" id="authorization">
-          I have authorization to test this domain.
+          I confirm that I have authorization to test this domain.
         </label>
-        <button class="continue-btn" onclick="goToScanner()">CONTINUE TO SCANNER <span>→</span></button>
+
+        <button class="continue-btn"
+                onclick="goToScanner()">
+          CONTINUE TO SCANNER →
+        </button>
+
       </div>
     </section>
+
   </main>
+
+  <!-- FEATURES -->
+  <section style="width:92%;max-width:950px;margin:35px auto;">
+
+    <div class="section-kicker">WHAT YOU CAN CHECK</div>
+
+    <h2 style="font-size:27px;margin:12px 0 20px;">
+      Network Diagnostic Tools
+    </h2>
+
+    <div class="features">
+
+      <div>
+        <h3>⚡ Ping Check</h3>
+        <p>Check network response and connectivity.</p>
+      </div>
+
+      <div>
+        <h3>◈ Port Check</h3>
+        <p>Review supported port availability.</p>
+      </div>
+
+      <div>
+        <h3>🌐 DNS Lookup</h3>
+        <p>Inspect public DNS records of a domain.</p>
+      </div>
+
+      <div>
+        <h3>🔒 SSL / TLS</h3>
+        <p>Review certificate and connection information.</p>
+      </div>
+
+      <div>
+        <h3>🛡 Security Headers</h3>
+        <p>Review important HTTP security headers.</p>
+      </div>
+
+      <div>
+        <h3>📡 HTTP Methods</h3>
+        <p>Check HTTP methods advertised by a server.</p>
+      </div>
+
+    </div>
+  </section>
+
 </div>
 
-<div id="mainScreen">
+<!-- ================================== -->
+<!-- SCANNER PAGE - HIDDEN BY DEFAULT   -->
+<!-- ================================== -->
+
+<div id="mainScreen" style="display:none;">
+
   <main>
-    <button class="back-btn" onclick="goBack()">← Back to Home</button>
+
+    <button class="back-btn" onclick="goBack()">
+      ← Back to Home
+    </button>
 
     <section class="scanner">
+
       <div class="scanner-topline">
-        <span class="scanner-chip"><i></i> DIAGNOSTIC ENGINE</span>
-        <span class="scanner-version">DANI SCAN / V1.0</span>
+        <div class="scanner-chip">DANI SCAN TERMINAL</div>
+        <div class="scanner-version">VERSION 1.0</div>
       </div>
 
       <div class="scanner-heading">
-        <div>
-          <div class="section-kicker">NETWORK INTELLIGENCE</div>
-          <h2>Network <span class="gradient">Scanner</span></h2>
-          <p class="scanner-description">Run diagnostics on an authorized domain.</p>
-        </div>
+        <h2>Network Scanner</h2>
         <div class="scanner-icon">⌁</div>
       </div>
 
+      <p class="scanner-description">
+        Enter an authorized domain and select a diagnostic tool.
+      </p>
+
+      <!-- TERMINAL -->
       <div class="terminal-heading">
-        <div class="terminal-dots"><i></i><i></i><i></i></div>
-        <span>DANI_SCAN_TERMINAL</span>
-        <span class="terminal-live">● LIVE</span>
+        <span class="terminal-dots">● ● ●</span>
+        <span class="terminal-live">● SYSTEM READY</span>
       </div>
 
       <div id="result" aria-live="polite">DANI SCAN TERMINAL
@@ -132,86 +253,179 @@
 [ INFO   ] Enter an authorized target below.
 ────────────────────────────</div>
 
+      <!-- TARGET -->
       <label for="target">TARGET DOMAIN</label>
+
       <div class="target-wrap">
-        <span class="target-prefix">⌕</span>
-        <input id="target" type="text" placeholder="example.com" autocomplete="off">
+        <span class="target-prefix">›</span>
+        <input
+          id="target"
+          type="text"
+          placeholder="example.com"
+          autocomplete="off">
       </div>
 
-      <div class="tools-heading">
-        <span>AVAILABLE TOOLS</span>
-        <span>12 MODULES</span>
-      </div>
+      <!-- TOOLS -->
+      <div class="tools-heading">AVAILABLE TOOLS</div>
 
       <div class="scanner-tools">
-        <button id="pingBtn" type="button">⚡ PING CHECK</button>
-        <button id="nmapBtn" type="button">◈ PORT CHECK</button>
-        <button id="dnsBtn" type="button">🌐 DNS LOOKUP</button>
-        <button id="sslBtn" type="button">🔒 SSL / TLS CHECK</button>
-        <button id="headersBtn" type="button">🛡 SECURITY HEADERS CHECK</button>
-        <button id="methodsBtn" type="button">📡 HTTP METHODS CHECK</button>
-        <button id="robotsBtn" type="button">🤖 ROBOTS.TXT CHECK</button>
-        <button id="sitemapBtn" type="button">🗺 SITEMAP CHECK</button>
-        <button id="emailSecBtn" type="button">📩 EMAIL SECURITY CHECK (SPF/DMARC)</button>
-        <button id="ipBtn" type="button">🌐 PUBLIC IP INFORMATION</button>
-        <button id="subdomainBtn" type="button" disabled>🔎 SUBDOMAIN DISCOVERY</button>
-        <button id="techBtn" type="button" disabled>💻 TECHNOLOGY DETECTION</button>
+
+        <button id="pingBtn" type="button">
+          ⚡ PING CHECK
+        </button>
+
+        <button id="nmapBtn" type="button">
+          ◈ PORT CHECK
+        </button>
+
+        <button id="dnsBtn" type="button">
+          🌐 DNS LOOKUP
+        </button>
+
+        <button id="sslBtn" type="button">
+          🔒 SSL / TLS CHECK
+        </button>
+
+        <button id="headersBtn" type="button">
+          🛡 SECURITY HEADERS CHECK
+        </button>
+
+        <button id="methodsBtn" type="button">
+          📡 HTTP METHODS CHECK
+        </button>
+
+        <button id="robotsBtn" type="button">
+          🤖 ROBOTS.TXT CHECK
+        </button>
+
+        <button id="sitemapBtn" type="button">
+          🗺 SITEMAP CHECK
+        </button>
+
+        <button id="emailSecBtn" type="button">
+          📩 EMAIL SECURITY CHECK
+        </button>
+
+        <button id="ipBtn" type="button">
+          🌐 PUBLIC IP INFORMATION
+        </button>
+
+        <button id="subdomainBtn" type="button" disabled>
+          🔎 SUBDOMAIN DISCOVERY
+        </button>
+
+        <button id="techBtn" type="button" disabled>
+          💻 TECHNOLOGY DETECTION
+        </button>
+
       </div>
 
       <div class="scan-footer">
-        <span>◈</span> Use only on systems you own or are authorized to test.
+        Only use diagnostic tools on authorized targets.
       </div>
+
     </section>
   </main>
 </div>
 
+<!-- ================================== -->
+<!-- HOME CONTENT                       -->
+<!-- ================================== -->
+
 <div id="homeBottom">
 
-  <section class="creator-card">
+  <!-- CREATOR -->
+  <section class="creator-card" id="creator">
+
     <div class="creator-image-wrap">
       <img src="/danyal.jpg" alt="Danyal Khan">
-      <span class="creator-online"><i></i> CREATOR</span>
     </div>
 
     <div class="creator-content">
-      <div class="section-kicker">THE PERSON BEHIND THE PROJECT</div>
-      <h2>⚡ About the Creator</h2>
+      <div class="section-kicker">THE CREATOR</div>
 
-      <div class="creator-copy">
-        <p><span class="green-text">Danyal Khan</span> is a self-taught <b>Ethical Hacker, Bug Bounty Hunter & Web Developer</b> from <span class="green-text">Dir Upper, Khyber Pakhtunkhwa (KPK), Pakistan.</span></p>
+      <h2 style="margin:8px 0;">
+        Danyal Khan
+      </h2>
 
-        <p>Coming from a remote area with limited resources, Danyal proved that passion matters more than a degree. Without any formal training or institute, he taught himself network security, ethical hacking and full-stack web development from scratch.</p>
+      <p class="creator-copy">
+        Ethical Hacker • Bug Bounty Hunter • Web Developer
+      </p>
 
-        <p>At just 17 years old, he built <b>DANI SCAN</b> - a free, open-access web-based network diagnostics platform made using an Android phone and Termux. It provides Ping, Port & DNS checks with no login, registration or payment.</p>
-
-        <p>His mission is simple - to make cybersecurity tools free and easy for students, developers, bug bounty hunters and security researchers, especially the youth of Pakistan who want to learn cybersecurity the right, legal way.</p>
-
-        <p>Security researcher recognized by <b>Microsoft MSRC</b> for responsible vulnerability disclosure.</p>
-      </div>
-
-      <div class="creator-details">
-        🎯 <b>Vision:</b> To keep essential cybersecurity tools 100% free and inspire self-taught learners from remote areas of KPK to build innovative tech solutions.<br><br>
-        📍 <b>Location:</b> Dir Upper, Khyber Pakhtunkhwa, Pakistan<br>
-        🛡 <b>Focus:</b> Bug Bounty Hunting, Web Security & Reconnaissance<br>
-        👽 <b>Bugcrowd:</b> <a href="https://bugcrowd.com/h/HackWithDanyal" target="_blank" rel="noopener noreferrer">bugcrowd.com/h/HackWithDanyal</a><br>
-        ✉ <b>Contact:</b> <a href="mailto:dk2008508@gmail.com">dk2008508@gmail.com</a><br>
-        👤 <b>LinkedIn:</b> <a href="https://www.linkedin.com/in/danyal-khan-19970b2a1" target="_blank" rel="noopener noreferrer">Danyal Khan on LinkedIn</a>
-      </div>
+      <p class="creator-details">
+        Building accessible network diagnostic tools
+        and exploring web security.
+      </p>
     </div>
+
   </section>
 
+  <!-- CREATOR DETAILS -->
+  <section style="width:92%;max-width:900px;margin:25px auto;">
+
+    <h2 style="margin-bottom:14px;">About the Creator</h2>
+
+    <p style="color:var(--muted);line-height:1.8;font-size:14px;">
+      Danyal Khan is a self-taught cybersecurity enthusiast
+      and web developer who built DANI SCAN using web
+      technologies and mobile development tools.
+    </p>
+
+    <p style="color:var(--muted);line-height:1.8;font-size:14px;margin-top:12px;">
+      His goal is to make useful network diagnostic tools
+      accessible to students, developers and security
+      researchers who want to learn and work responsibly.
+    </p>
+
+    <div class="creator-details" style="margin-top:18px;">
+
+      🛡 Focus: Web Security & Network Diagnostics<br>
+
+      👽 Bugcrowd:
+      <a href="https://bugcrowd.com/h/HackWithDanyal"
+         target="_blank" rel="noopener">
+        HackWithDanyal
+      </a><br>
+
+      ✉ Contact:
+      <a href="mailto:dk2008508@gmail.com">
+        dk2008508@gmail.com
+      </a><br>
+
+      👤 LinkedIn:
+      <a href="https://www.linkedin.com/in/danyal-khan-19970b2a1"
+         target="_blank" rel="noopener">
+        Danyal Khan
+      </a>
+
+    </div>
+
+  </section>
+
+  <!-- HERO INFO -->
   <section class="hero">
-    <div class="hero-orbit">◈</div>
-    <div class="tag">NETWORK INTELLIGENCE PLATFORM</div>
-    <h1>Advanced Network<br><span class="gradient">Diagnostics</span></h1>
-    <p>Analyze website connectivity and inspect public DNS records with a professional diagnostic interface.</p>
-    <div class="hero-note"><span>✓</span> DANI SCAN - Free Network Scanner | No Login, No Payment</div>
+    <div class="tag">BUILT FOR NETWORK AWARENESS</div>
+
+    <h1>
+      ADVANCED<br>
+      <span class="gradient">DIAGNOSTICS.</span>
+    </h1>
+
+    <p>
+      A simple place to perform supported network
+      and website diagnostic checks.
+    </p>
   </section>
 
+  <!-- RATING -->
   <section class="rating" id="rating">
-    <div class="section-kicker">YOUR OPINION MATTERS</div>
-    <h3>⭐ Rate My Website</h3>
-    <p>Facing any problem? Give a rating and tell us.</p>
+
+    <h3>⭐ Rate DANI SCAN</h3>
+
+    <p style="color:var(--muted);margin-top:10px;">
+      Share your experience and feedback.
+    </p>
+
     <div id="stars">
       <span onclick="setRating(1)">☆</span>
       <span onclick="setRating(2)">☆</span>
@@ -219,214 +433,339 @@
       <span onclick="setRating(4)">☆</span>
       <span onclick="setRating(5)">☆</span>
     </div>
-    <textarea id="feedbackText" placeholder="Write your feedback here..."></textarea>
-    <button onclick="sendFeedback()">SEND FEEDBACK →</button>
-    <p id="thanksMsg" style="display:none;color:#22ff88">Feedback message prepared!</p>
+
+    <textarea
+      id="feedbackText"
+      placeholder="Write your feedback here..."></textarea>
+
+    <br>
+
+    <button onclick="sendFeedback()">
+      SEND FEEDBACK
+    </button>
+
+    <p id="thanksMsg" style="display:none;">
+      Feedback message prepared!
+    </p>
+
   </section>
 
-  <footer>
-    <div class="faq">
-      <div class="section-kicker">HELP CENTER</div>
-      <h2>❓ Frequently Asked Questions - DANI SCAN</h2>
+  <!-- FAQ -->
+  <section class="faq">
 
-      <div class="faq-item"><b>Q: Is DANI SCAN a Free Website Scanner?</b><p>A: Yes, DANI SCAN is a 100% Free Website Scanner Online. No payment, no hidden charges, forever free.</p></div>
-      <div class="faq-item"><b>Q: Do I need to login to use DANI SCAN?</b><p>A: No. No Login, No Sign Up, No Registration required. Just open the website and start scanning.</p></div>
-      <div class="faq-item"><b>Q: What can I check with DANI SCAN?</b><p>A: You can check Ping, Port Scanner and DNS Lookup for any website in seconds.</p></div>
-      <div class="faq-item"><b>Q: Who created DANI SCAN?</b><p>A: DANI SCAN was created by Danyal Khan, a 17-year-old self-taught Ethical Hacker from Dir Upper, Khyber Pakhtunkhwa, Pakistan.</p></div>
-      <div class="faq-item"><b>Q: Is DANI SCAN safe to use?</b><p>A: It is designed for learning, testing and protecting websites. Only test systems you own or have permission to assess.</p></div>
-      <div class="faq-item"><b>Q: Does it work on mobile?</b><p>A: Yes, DANI SCAN works on mobile, tablet and PC.</p></div>
+    <div class="section-kicker">HELP CENTER</div>
+    <h2 style="margin:12px 0 20px;">
+      Frequently Asked Questions
+    </h2>
+
+    <div class="faq-item">
+      <b>Is DANI SCAN free to use?</b>
+      <p style="color:var(--muted);margin-top:8px;">
+        DANI SCAN provides access to its available diagnostic tools
+        without requiring an account.
+      </p>
     </div>
 
-    <div class="footer-bottom">
-      <div class="footer-brand">DANI <span>SCAN</span></div>
-      <p>Network Diagnostics Platform</p>
-      <p>© 2026 DANI SCAN</p>
-      <p>Created by Danyal Khan on 17 NOV 2026 — Bug Bounty Hunter & Web Developer from KPK, Dir Upper, Pakistan</p>
+    <div class="faq-item">
+      <b>Do I need to create an account?</b>
+      <p style="color:var(--muted);margin-top:8px;">
+        No account is required for the currently available tools.
+      </p>
     </div>
-  </footer>
+
+    <div class="faq-item">
+      <b>What can I check?</b>
+      <p style="color:var(--muted);margin-top:8px;">
+        Available checks include Ping, Port, DNS, SSL/TLS,
+        Security Headers and other listed diagnostics.
+      </p>
+    </div>
+
+    <div class="faq-item">
+      <b>Can I use it on mobile?</b>
+      <p style="color:var(--muted);margin-top:8px;">
+        Yes. The website is designed to work on mobile,
+        tablet and desktop screens.
+      </p>
+    </div>
+
+    <div class="faq-item">
+      <b>Can I test any website?</b>
+      <p style="color:var(--muted);margin-top:8px;">
+        Only test websites and systems that you own
+        or have explicit permission to assess.
+      </p>
+    </div>
+
+  </section>
+
 </div>
 
-<div id="aboutPage">
-  <button class="back-btn" onclick="goHomeFromAbout()">← Back to Home</button>
-  <div class="about-panel">
-    <div class="section-kicker">ABOUT THE PLATFORM</div>
-    <h2>⚡ About DANI SCAN</h2>
-    <p class="about-intro">DANI SCAN is a free Network Diagnostics Platform from Dir Upper, KPK, Pakistan. Our goal is to bring essential security and network tools together in one place.</p>
+<!-- ABOUT PAGE -->
+<div id="aboutPage" style="display:none;">
 
-    <h3>🛠️ Our Tools - In Detail</h3>
-    <div class="about-tools">
-      <p><b>1. PING CHECK:</b> This tool checks if a website is live, online and working or if it is down. It sends a small signal to the website and measures how fast the website replies. If the reply time is low, it means the website is fast. If there is no reply, it means the website is down or blocking the connection. It is the first step to check any website problem.</p>
+  <main>
 
-      <p><b>2. PORT CHECK:</b> Every website has different ports like doors. Some ports are for website (80, 443), some are for email, some are for database. This tool scans and shows which ports are open and which are closed. If an unnecessary port is open, website owners can review and secure it.</p>
+    <button class="back-btn" onclick="goHomeFromAbout()">
+      ← Back to Home
+    </button>
 
-      <p><b>3. DNS LOOKUP:</b> DNS is like a phonebook of the internet. When you type google.com, DNS tells your browser which IP address to go to. This tool shows the A record, CNAME, MX record, TXT record and Name Servers of any domain.</p>
+    <section class="about-panel">
 
-      <p><b>4. SSL / TLS CHECK:</b> SSL is the lock (https) you see in your browser. This tool checks if that lock is real, valid and safe. It shows certificate information and validity.</p>
+      <h2>⚡ About DANI SCAN</h2>
 
-      <p><b>5. SECURITY HEADERS CHECK:</b> Security Headers help protect a website against common web security issues. This tool checks whether important headers like Content-Security-Policy, X-Frame-Options, Strict-Transport-Security and X-Content-Type-Options are present.</p>
+      <p class="about-intro">
+        DANI SCAN is a network diagnostics platform
+        designed to bring useful website and network
+        checks together in one place.
+      </p>
 
-      <p><b>6. HTTP METHODS CHECK:</b> Websites use different methods to communicate with servers, such as GET, POST, PUT and DELETE. This tool checks which methods are allowed so website owners can review their server configuration.</p>
+      <h3>Available Diagnostic Tools</h3>
 
-      <p><b>7. ROBOTS.TXT CHECK:</b> Robots.txt is a file that provides crawling instructions to search engines. This tool checks if this file exists and what it contains. Remember, robots.txt is public and is not an access-control mechanism.</p>
+      <div class="about-tools">
 
-      <p><b>8. SITEMAP CHECK:</b> A Sitemap is a map of a website. It lists pages for search engines so they can discover and index them. This tool will check if the sitemap exists and is working - Coming Soon.</p>
+        <p><b>1. PING CHECK:</b>
+        Checks network response and connectivity.</p>
 
-      <p><b>9. WHOIS LOOKUP:</b> WHOIS provides domain registration information, such as registration dates, registrar and name servers - Coming Soon.</p>
+        <p><b>2. PORT CHECK:</b>
+        Checks supported port availability for authorized targets.</p>
 
-      <p><b>10. PUBLIC IP INFO:</b> This tool will show public IP information and approximate network details - Coming Soon.</p>
+        <p><b>3. DNS LOOKUP:</b>
+        Displays publicly available DNS records.</p>
 
-      <p><b>11. SUBDOMAIN DISCOVERY:</b> This tool will help identify publicly discoverable subdomains for authorized domains - Coming Soon.</p>
+        <p><b>4. SSL / TLS CHECK:</b>
+        Reviews certificate and connection information.</p>
 
-      <p><b>12. TECHNOLOGY DETECTION:</b> This tool will detect publicly identifiable website technologies, CMS, server and frameworks - Coming Soon.</p>
-    </div>
+        <p><b>5. SECURITY HEADERS:</b>
+        Reviews important HTTP security headers.</p>
 
-    <p class="about-mission">Our Target: 50 Tools in One Place - All Free, No Login, No Payment!</p>
-  </div>
+        <p><b>6. HTTP METHODS:</b>
+        Checks which HTTP methods a server advertises.</p>
+
+        <p><b>7. ROBOTS.TXT:</b>
+        Checks whether a public robots.txt file is available.</p>
+
+        <p><b>8. SITEMAP:</b>
+        Checks for a publicly available sitemap.</p>
+
+        <p><b>9. EMAIL SECURITY:</b>
+        Reviews publicly available SPF and DMARC information.</p>
+
+        <p><b>10. PUBLIC IP:</b>
+        Provides public IP information where supported.</p>
+
+        <p><b>11. SUBDOMAIN DISCOVERY:</b>
+        Planned tool.</p>
+
+        <p><b>12. TECHNOLOGY DETECTION:</b>
+        Planned tool.</p>
+
+      </div>
+
+      <div class="about-mission">
+        <b>Our Mission:</b>
+        Make network diagnostics easier to understand
+        and encourage responsible security learning.
+      </div>
+
+    </section>
+
+  </main>
+
 </div>
 
+<!-- PERMISSION MODAL - PRESERVED FOR EXISTING SCRIPT -->
 <div id="permissionModal">
+
   <div class="permission-card">
+
     <h2>🛡 AUTHORIZATION REQUIRED</h2>
-    <p>Only test domains you own or have explicit permission to assess.</p>
-    <label><input type="checkbox" id="permissionConfirm"> I have permission to test this domain.</label>
-    <button id="permissionContinue" disabled>CONTINUE</button>
-    <button id="permissionCancel" class="cancel">CANCEL</button>
+
+    <p>
+      Only test domains you own or have explicit permission
+      to assess.
+    </p>
+
+    <label>
+      <input type="checkbox" id="permissionConfirm">
+      I have permission to test this domain.
+    </label>
+
+    <button id="permissionContinue" disabled>
+      CONTINUE
+    </button>
+
+    <button id="permissionCancel" class="cancel">
+      CANCEL
+    </button>
+
   </div>
+
 </div>
 
+<!-- EXISTING SCANNER JAVASCRIPT -->
 <script src="/script.js"></script>
 
+<!-- PAGE NAVIGATION -->
 <script>
+
 function goToScanner() {
+
   const check = document.getElementById("authorization");
-  if (!check.checked) {
-    alert("Please tick the Authorized box first!");
+
+  if (!check || !check.checked) {
+    alert("Please confirm authorization before continuing.");
     return;
   }
 
   document.getElementById("welcomeScreen").style.display = "none";
   document.getElementById("mainScreen").style.display = "block";
+  document.getElementById("homeBottom").style.display = "none";
   document.getElementById("aboutPage").style.display = "none";
-  document.getElementById("homeBottom").style.display = "block";
+
   closeMenu();
-  window.scrollTo(0,0);
+  window.scrollTo(0, 0);
 }
 
 function goBack() {
+
   document.getElementById("mainScreen").style.display = "none";
   document.getElementById("welcomeScreen").style.display = "block";
-  document.getElementById("aboutPage").style.display = "none";
   document.getElementById("homeBottom").style.display = "block";
-  window.scrollTo(0,0);
+  document.getElementById("aboutPage").style.display = "none";
+
+  window.scrollTo(0, 0);
 }
 
 function goHome() {
-  goBack();
+
+  document.getElementById("mainScreen").style.display = "none";
+  document.getElementById("welcomeScreen").style.display = "block";
+  document.getElementById("homeBottom").style.display = "block";
+  document.getElementById("aboutPage").style.display = "none";
+
   closeMenu();
+  window.scrollTo(0, 0);
 }
 
 function openMenu() {
-  document.getElementById("myMenu").style.display = "block";
+  document.getElementById("myMenu").classList.add("active");
 }
 
 function closeMenu() {
-  document.getElementById("myMenu").style.display = "none";
+  document.getElementById("myMenu").classList.remove("active");
 }
 
 function showAbout() {
+
   document.getElementById("welcomeScreen").style.display = "none";
   document.getElementById("mainScreen").style.display = "none";
   document.getElementById("homeBottom").style.display = "none";
   document.getElementById("aboutPage").style.display = "block";
+
   closeMenu();
-  window.scrollTo(0,0);
+  window.scrollTo(0, 0);
 }
 
 function goHomeFromAbout() {
+
   document.getElementById("aboutPage").style.display = "none";
   document.getElementById("welcomeScreen").style.display = "block";
   document.getElementById("homeBottom").style.display = "block";
-  window.scrollTo(0,0);
+
+  window.scrollTo(0, 0);
 }
 
 function showCreator() {
-  document.getElementById("aboutPage").style.display = "none";
-  document.getElementById("welcomeScreen").style.display = "block";
-  document.getElementById("mainScreen").style.display = "none";
-  document.getElementById("homeBottom").style.display = "block";
-  closeMenu();
-  window.scrollTo(0,0);
-  setTimeout(() => {
-    window.scrollTo(0,600);
-  },100);
+
+  goHome();
+
+  setTimeout(function() {
+    document.getElementById("creator").scrollIntoView({
+      behavior: "smooth"
+    });
+  }, 100);
 }
 
 function showRating() {
-  document.getElementById("aboutPage").style.display = "none";
-  document.getElementById("welcomeScreen").style.display = "block";
-  document.getElementById("mainScreen").style.display = "none";
-  document.getElementById("homeBottom").style.display = "block";
-  closeMenu();
-  window.scrollTo(0,0);
-  setTimeout(() => {
-    document.getElementById("rating").scrollIntoView({behavior:"smooth"});
-  },150);
+
+  goHome();
+
+  setTimeout(function() {
+    document.getElementById("rating").scrollIntoView({
+      behavior: "smooth"
+    });
+  }, 100);
 }
+
+/* RATING */
 
 let myRating = 0;
 
 function setRating(n) {
+
   myRating = n;
+
   const stars = document.getElementById("stars").children;
 
-  for (let i=0; i<5; i++) {
-    stars[i].textContent = i<n ? "★" : "☆";
-    stars[i].style.color = i<n ? "#FFD700" : "#fff";
+  for (let i = 0; i < 5; i++) {
+    stars[i].textContent = i < n ? "★" : "☆";
+    stars[i].style.color = i < n ? "#FFD700" : "#ffffff";
   }
 }
 
 function sendFeedback() {
+
   if (!myRating) {
     alert("Please select stars first!");
     return;
   }
 
   const msg = document.getElementById("feedbackText").value.trim();
-  const text = encodeURIComponent(
-    "DANI SCAN Feedback\nRating: " + myRating + " Stars\nFeedback: " + msg
+
+  const feedback = encodeURIComponent(
+    "DANI SCAN Feedback\n" +
+    "Rating: " + myRating + " Stars\n" +
+    "Feedback: " + msg
   );
 
   window.open(
-    "https://wa.me/923435315207?text="+text,
-    "_blank",
-    "noopener,noreferrer"
+    "https://wa.me/923435315207?text=" + feedback,
+    "_blank"
   );
 }
-</script>
 
-<script>
+/* LOADER */
+
 let loadP = 0;
 
-let loadTimer = setInterval(() => {
+const loadTimer = setInterval(function() {
+
   loadP += 2;
 
   if (loadP >= 100) {
+
     loadP = 100;
     clearInterval(loadTimer);
 
-    setTimeout(() => {
-      let loader = document.getElementById("loader");
+    setTimeout(function() {
+
+      const loader = document.getElementById("loader");
+
       loader.style.opacity = "0";
 
-      setTimeout(() => {
+      setTimeout(function() {
         loader.style.display = "none";
-      },500);
-    },200);
+      }, 500);
+
+    }, 200);
   }
 
   document.getElementById("fill1").style.width = loadP + "%";
   document.getElementById("loader-percent").textContent = loadP + "%";
-},40);
+
+}, 40);
+
 </script>
 
 </body>
